@@ -1,115 +1,101 @@
-**Project Title**
+# 📈 Trader Behavior Insights — Fear vs Greed Analysis
 
-Trader Behavior Insights using Market Sentiment (Fear vs Greed Analysis)
+> **Core question:** Do traders actually behave differently when markets are fearful vs greedy? And does behavior predict profitability?
 
-**Objective**
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org)
 
-The objective of this project is to analyze the relationship between Bitcoin market sentiment (Fear and Greed Index) and trader behavior using historical trading data from Hyperliquid.
+---
 
-The analysis focuses on understanding how market sentiment influences trader performance, trading activity, and risk-taking behavior, and how these observations can help in forming smarter trading strategies.
+## 🔍 Key Findings
 
-**Dataset Description**
+**1. Market sentiment measurably impacts profitability**
+Average trader PnL is higher during Greed periods — traders enter positions with more confidence and better timing when sentiment is positive.
 
-Two datasets were used in this analysis:
+**2. Fear makes bad traders worse — not good traders**
+Consistently profitable traders maintain stable performance across both Fear and Greed. It's undisciplined traders who blow up during Fear markets. **Discipline, not market conditions, is the real differentiator.**
 
-1. Bitcoin Market Sentiment Dataset
+**3. High trading frequency during Fear = worse outcomes**
+Traders who increased trade count during Fear periods performed worse on average — overtrading during uncertainty is a predictable and preventable mistake.
 
-Contains daily market sentiment classified as:
-Fear
-Greed
+---
 
-Columns:
-Date
-Classification
+## 🎯 Project Overview
 
-2. Historical Trader Dataset (Hyperliquid)
+Merged two real-world datasets — Bitcoin Fear & Greed Index and historical trade data from Hyperliquid (a live crypto derivatives platform) — to analyze how market sentiment shapes trader behavior and outcomes.
 
-Contains trading activity information such as:
+This is a **behavioral analysis**, not a price prediction model.
 
-Account
-Coin traded
-Trade size
-Trade direction
-Execution price
-Closed Profit & Loss (PnL)
-Timestamp
+---
 
-**Data Preparation**
+## 🗂 Datasets
 
-The following preprocessing steps were performed:
-Loaded both datasets using Python (Pandas)
-Checked dataset dimensions and structure
-Removed duplicate records
-Converted timestamps into datetime format
-Extracted trading date from timestamps
-Standardized column names
-Aligned both datasets at daily level using date
-Merged trader data with market sentiment dataset
+| Dataset | Source |
+|---------|--------|
+| Bitcoin Fear & Greed Index | [Kaggle](https://www.kaggle.com/datasets/adityamohan20/fear-and-greed-index-bitcoin) |
+| Hyperliquid Historical Trader Data | [Kaggle](https://www.kaggle.com/datasets/sujalneupane/hyperliquid-trading-data) |
 
-This ensured that each trade could be analyzed under corresponding market sentiment conditions.
+---
 
-**Feature Engineering / Key Metrics**
+## ⚙️ Data Preparation
 
-To analyze trader behavior, the following metrics were created:
+1. Loaded both datasets using Python (Pandas)
+2. Removed duplicates and validated data integrity
+3. Converted all timestamps to `datetime` format
+4. Extracted trade date from timestamps
+5. **Merged trader data with sentiment data on date** — every trade labeled with that day's market sentiment
 
-Daily PnL per trader/account
-Number of trades per day
-Average trade size (USD)
-Long vs Short trade distribution
-Trader activity frequency
-Profitability segmentation (Profitable vs Loss-making traders)
+---
 
-**Analysis Approach**
+## 🧮 Features Engineered
 
-The analysis was performed to answer the following questions:
+- Daily PnL per trader
+- Trade count per day
+- Average trade size (USD)
+- Long vs Short distribution
+- Trader profitability segments (consistently profitable / inconsistent / loss-making)
 
-1. Does trader performance differ between Fear and Greed market conditions?
-2. Do traders change behavior depending on sentiment?
-3. Are certain trader groups more stable or profitable?
+---
 
-Visualizations and grouped statistical comparisons were used to support findings.
+## 💡 Strategy Recommendations
 
-**Key Insights**
-**Insight 1 — Market Sentiment Impacts Profitability**
+| Condition | Action |
+|-----------|--------|
+| Fear sentiment | Reduce position size — volatility spikes, undisciplined traders lose disproportionately |
+| Greed sentiment | Increase participation carefully — opportunities exist but crowded trades reverse sharply |
+| New traders | Avoid overtrading during Fear — data shows high frequency during Fear = negative PnL |
 
-Average trader profitability shows noticeable variation between Fear and Greed periods. Traders generally achieve better performance during Greed sentiment compared to Fear conditions, indicating stronger market confidence during positive sentiment phases.
+---
 
-**Insight 2 — Trading Activity Increases During Greed Markets**
+## 🚀 How to Run
 
-Trade frequency analysis shows higher trading participation during Greed sentiment. Traders appear more active and willing to enter positions when market outlook is positive, while Fear periods show relatively cautious behavior.
+```bash
+pip install -r requirements.txt
+jupyter notebook Trader_Behavior_vs_Market_Sentiment.ipynb
+```
 
-**Insight 3 — Behavioral Difference Between Trader Segments**
+---
 
-Trader segmentation indicates that consistently profitable traders maintain relatively stable performance across sentiments, whereas loss-making traders experience larger negative outcomes during Fear markets. This suggests that disciplined trading behavior plays an important role during volatile periods.
+## 📂 Project Structure
 
-**Strategy Recommendations (Actionable Output)**
+```
+Trader-Behavior-Insights/
+├── Trader_Behavior_vs_Market_Sentiment.ipynb
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
-Based on observed patterns, the following strategy ideas are proposed:
+---
 
-**Strategy 1 — Risk Reduction During Fear Sentiment**
+## 🛠 Tools Used
 
-During Fear market conditions, traders may reduce trade size or exposure to limit losses caused by increased uncertainty and volatility.
+Python · Pandas · Matplotlib · Seaborn · Jupyter Notebook
 
-**Strategy 2 — Controlled Participation During Greed Markets**
+---
 
-Greed sentiment periods show increased profitability opportunities; however, traders should increase participation cautiously while maintaining proper risk management.
+## 👤 Author
 
-**Strategy 3 — Behavior-Based Trading Discipline**
-
-New or inconsistent traders should avoid overtrading during negative sentiment periods and adopt structured trading strategies similar to consistently profitable trader segments.
-
-**Conclusion**
-
-This analysis demonstrates that market sentiment plays an important role in influencing trader behavior and performance. Greed periods encourage higher participation and profitability, while Fear periods introduce higher risk exposure.
-
-Understanding behavioral patterns across different trader segments can help design more disciplined and sentiment-aware trading strategies.
-
-
-**Tools Used...:**
-
-Python
-Pandas
-Matplotlib
-Seaborn
-
-Jupyter Notebook
+**Gaurav Nikam** — Aspiring Data Analyst | MCA Student, Pune
+[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-44842a345) · [GitHub](https://github.com/gauravnikam777-vision) · [Portfolio](https://gaurav-nikam-777.vercel.app)
