@@ -95,6 +95,18 @@ Python · Pandas · Matplotlib · Seaborn · Jupyter Notebook
 
 ---
 
+## 🙋 My Contribution
+
+Individual project. What I did:
+
+- Merged the Bitcoin Fear & Greed Index with Hyperliquid trade data and cleaned both datasets in Pandas
+- Engineered trader-level features and compared performance across Fear and Greed periods
+- Wrote the findings and strategy recommendations
+
+## 🧰 Skills Demonstrated
+
+Python | Pandas | Data cleaning | Feature engineering | EDA | Matplotlib | Seaborn | Business insight writing
+
 ## 👤 Author
 
 **Gaurav Nikam** — Aspiring Data Analyst | MCA Student, Pune
