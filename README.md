@@ -8,6 +8,15 @@
 
 ---
 
+## ⚡ At a Glance
+
+| | |
+|:--|:--|
+| **🙋 My role** | Solo analysis: merged and cleaned both datasets, built trader-level features, wrote the findings |
+| **📈 Result** | **Discipline, not market sentiment, separates profitable traders** · overtrading during Fear leads to worse outcomes |
+| **🛠️ Stack** | Python · Pandas · Matplotlib · Seaborn · Jupyter |
+| **🔗 Live / Source** | Notebook and findings in this repo |
+
 ## 🔍 Key Findings
 
 **1. Market sentiment measurably impacts profitability**
